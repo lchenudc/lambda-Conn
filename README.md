@@ -116,4 +116,4 @@ faithful reproduction.
 
 ## License
 
-The paper is released under CC BY 4.0. *(Choose a license for the code, for example MIT, and add a `LICENSE` file.)*
+The code is released under the MIT License (see LICENSE). The paper is released under CC BY 4.0.
